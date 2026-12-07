@@ -79,7 +79,7 @@ Additional package dependencies may be required for specific downstream analyses
 
 ## Manuscript Status
 
-Manuscript under review with The Journal of Immunology as of 2026/11/12.
+Manuscript accepted for publication by The Journal of Immunology as of 2026/12/02.
 
 ## Author
 
